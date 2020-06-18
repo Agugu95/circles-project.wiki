@@ -1,3 +1,7 @@
-# Web Bulletin Service 
+# Wiki
+- 프로젝트 진행 내용을 기록하고자 함.
+- Notion과 병행 
 
-##
+## 기획
+## 회의록 
+## 개발 환경 
